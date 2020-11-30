@@ -4,28 +4,18 @@ No requirements.
 
 ## Providers
 
-The following providers are used by this module:
+| Name | Version |
+|------|---------|
+| time | n/a |
 
-- time
+## Inputs
 
-## Required Inputs
-
-The following input variables are required:
-
-### example
-
-Description: Example
-
-Type: `any`
-
-## Optional Inputs
-
-No optional input.
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| example | Example | `any` | n/a | yes |
 
 ## Outputs
 
-The following outputs are exported:
-
-### epoch
-
-Description: epoch timestamp
+| Name | Description |
+|------|-------------|
+| epoch | epoch timestamp |
